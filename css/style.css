@@ -40,7 +40,7 @@ main {
     font-family: sans-serif;
 }
 
-.logo a{
+.logo a {
     color: #F5F0E7;
     text-decoration: none;
 }
@@ -145,6 +145,7 @@ main {
 .produkt-karte {
     font-family: sans-serif;
 }
+
 
 
 
@@ -264,3 +265,24 @@ about-image {
     line-height: 1.5;
 }
 
+
+
+
+
+.impressum {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #F5F0E7;
+}
+
+.impressum h1 {
+    color: #30241F;
+}
+
+.impressum-block h3 {
+    color: #754019;
+}
+
+.impressum-block p {
+    color: #754019;
+}
