@@ -16,12 +16,18 @@
 - HTML für die Struktur der Webseite
 - CSS für Gestaltung und Layout
 - JavaScript für den Dark/Light Button 
+- Responsive Design für die Darstellung auf verschiedenen Bildschirmgrössen
 
 ### Reflexion
 
-Ziel war es, eine übersichtliche  Webseite zu gestalten, auf der unterschiedliche Pinselarten entdeckt werden können. Es sollte an einen einfachen Onlineshop erinnern.
+Ziel war es, eine übersichtliche Webseite zu gestalten, auf der unterschiedliche Pinselarten entdeckt werden können. Das Design sollte an einen einfachen Onlineshop erinnern.
 
-Der Inhalt dieses Moduls war mir noch vollkommen neu und ich kannte weder Code noch die Programme. Im Verlauf dieses Projekts haben sich mir aber viele Fragen geklärt und ich verstehe nun den Unterschied von html, css und javaScript und wie diese zusammenarbeiten.  Auch in PhpStorm und im Code finde ich mich mittlerweile ziemlich gut zurecht.
-Es stellte sich heraus, dass die grössten Herausforderungen die scheinbar kleinsten Veränderungen waren. Einen Text auf eine Bestimmte weise anzuordnen oder Abstände zu definieren wurde zur Detektivarbeit, bis man herausgefunden hat, was alles zusammenhängt und was schlussendlich geändert werden muss. Oder dass ich die Farben von Anfang an als Variabeln definieren hätte sollen ist mir auch zu spät aufgefallen. Deshalb musste ich im Nachhinein, als ich beim JavaScript Teil des Projekts angelangt bin, die Variabeln erstellen und alle betroffenen farben einzeln umschreiben.
-Würde ich erneut eine Webseite Mit html und css schreiben, wüsste ich nun besser, wie ich es zu strukturieren habe, damit es übersichtlicher bleibt und sich wendiger Fehler einschleichen.
+Der Inhalt dieses Moduls war für mich vollkommen neu und ich kannte weder die Programmiersprachen noch die verwendeten Programme. Im Verlauf dieses Projekts haben sich für mich jedoch viele Fragen geklärt. Ich verstehe nun den Unterschied zwischen HTML, CSS und JavaScript und weiss, wie diese Technologien zusammenarbeiten. Auch in PhpStorm und im Code finde ich mich mittlerweile ziemlich gut zurecht.
+
+Es stellte sich heraus, dass die grössten Herausforderungen oft die scheinbar kleinsten Veränderungen waren. Einen Text auf eine bestimmte Weise anzuordnen oder Abstände zu definieren, wurde manchmal zur Detektivarbeit. Ich musste herausfinden, was alles zusammenhängt und welche Stelle im Code schlussendlich angepasst werden muss.
+
+Auch dass ich die Farben von Anfang an als Variablen hätte definieren sollen, ist mir erst später aufgefallen. Deshalb musste ich diese im Nachhinein erstellen und alle betroffenen Farben einzeln anpassen.
+
+Wenn ich erneut eine Webseite mit HTML und CSS erstellen würde, wüsste ich nun besser, wie ich den Code strukturieren muss, damit er übersichtlicher bleibt und sich weniger Fehler einschleichen.
+
 Durch das Projekt konnte ich den Ablauf, die Gestaltung und die Entwicklung einer eigenen Webseite besser verstehen.
