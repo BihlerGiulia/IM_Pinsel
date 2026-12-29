@@ -104,24 +104,24 @@ main {
 
 
 .hero {
-    background-color: #F5F0E7;
-    padding: 40px 55px;
+    background-color: var(--farbe-hintergrund);
+    padding: 40px
 }
 
 .hero-kicker {
-    color: #B64A32;
+    color: var(--farbe-akzent);
     font-size: var(--font-h6);
     margin-bottom: 20px;
 }
 
 .hero-title {
-    color: #30241F;
+    color: var(--farbe-text);
     font-size: var(--font-h1);
     margin-bottom: 30px;
 }
 
 .hero-description {
-    color: #754019;
+    color: var(--farbe-braun);
     font-size: var(--font-h4);
     margin: 0;
 }
@@ -130,7 +130,7 @@ main {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
     gap: 30px;
-    background-color: #F5F0E7;
+    background-color: var(--farbe-hintergrund)
     padding: 30px;
 }
 
@@ -154,12 +154,12 @@ main {
 }
 
 .produkt-karte h3 {
-    color: #30241F;
+    color: var(--farbe-text)
 
 }
 
 .produkt-karte p {
-    color: #754019;
+    color: var(--farbe-braun)
     font-size: var(--font-h5);
 }
 
@@ -339,7 +339,7 @@ main {
     align-items: center;
     gap: 60px;
     padding: 50px;
-    background-color: #F5F0E7;
+    background-color: var(--farbe-hintergrund);
 }
 
 .about-image {
@@ -355,14 +355,14 @@ main {
 }
 
 .about-text-titel {
-    color: #30241F;
+    color: var(--farbe-text);
     font-size: var(--font-h4);
     flex: 1;
     min-width: 0;
 }
 
 .about-text {
-    color: #754019;
+    color: var(--farbe-braun);
     font-size: var(--font-h5);
     flex: 1;
 }
@@ -379,20 +379,20 @@ main {
 .impressum {
     text-align: center;
     padding: 40px 20px;
-    background-color: #F5F0E7;
+    background-color: var(--farbe-hintergrund)
 }
 
 .impressum h1 {
-    color: #30241F;
+    color: var(--farbe-text)
     margin-bottom: 50px;
 }
 
 .impressum-block h3 {
-    color: #754019;
+    color: var(--farbe-braun)
 }
 
 .impressum-block p {
-    color: #754019;
+    color: var(--farbe-braun)
 }
 
 
@@ -400,16 +400,16 @@ main {
 .kontakt {
     text-align: center;
     padding: 40px 20px;
-    background-color: #F5F0E7;
+    background-color: var(--farbe-hintergrund)
 }
 
 .kontakt h1 {
-    color: #30241F;
+    color: var(--farbe-text)
     margin-bottom: 20px;
 }
 
 .kontakt-beschreibung {
-    color: #754019;
+    color: var(--farbe-braun)
     font-size: var(--font-h5);
     margin-bottom: 50px;
 }
@@ -429,7 +429,7 @@ main {
 }
 
 .kontakt-formular label {
-    color: #30241F;
+    color: var(--farbe-text)
     font-size: var(--font-h5);
 }
 
@@ -461,6 +461,7 @@ main {
 }
 
 
+
 @media (max-width: 600px) {
     .about-image {
         width: 100%;
@@ -488,6 +489,21 @@ body.dark-mode .produkt-karte p {
     color: var(--dark-gelb);
 }
 
+body.dark-mode .hero {
+    background-color: var(--dark-hintergrund);
+}
+
+body.dark-mode .hero-kicker,
+body.dark-mode .hero-title,
+body.dark-mode .hero-description {
+    color: var(--dark-text);
+}
+
+body.dark-mode .produkt-karten {
+    background-color: var(--dark-hintergrund);
+}
+
+
 
 
 body.dark-mode .kontakt-formular {
@@ -503,5 +519,61 @@ body.dark-mode .kontakt-formular textarea {
 }
 
 body.dark-mode .kontakt-formular label {
+    color: var(--dark-text);
+}
+
+
+
+
+body.dark-mode .about {
+    background-color: var(--dark-hintergrund);
+}
+
+body.dark-mode .about-text-titel {
+    color: var(--dark-text);
+}
+
+body.dark-mode .about-text {
+    color: var(--dark-text);
+}
+
+
+
+
+body.dark-mode .kontakt {
+    background-color: var(--dark-hintergrund);
+}
+
+body.dark-mode .kontakt h1 {
+    color: var(--dark-text);
+}
+
+body.dark-mode .kontakt-beschreibung {
+    color: var(--dark-text);
+}
+
+body.dark-mode .kontakt-formular button {
+    background-color: var(--dark-akzent);
+    color: var(--dark-hintergrund);
+}
+
+
+
+
+body.dark-mode .mode-button {
+    background-color: var(--dark-akzent);
+    color: var(--dark-hintergrund);
+}
+
+
+
+
+body.dark-mode .impressum {
+    background-color: var(--dark-hintergrund);
+}
+
+body.dark-mode .impressum h1,
+body.dark-mode .impressum-block h3,
+body.dark-mode .impressum-block p {
     color: var(--dark-text);
 }
