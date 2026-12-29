@@ -6,6 +6,24 @@
     --font-h4: 17px;
     --font-h5: 14px;
     --font-h6: 12px;
+
+    --farbe-hintergrund: #F5F0E7;
+    --farbe-text: #30241F;
+    --farbe-akzent: #B64A32;
+    --farbe-braun: #754019;
+    --farbe-gelb: #E0A044;
+
+    --dark-hintergrund: #211A17;
+    --dark-header: #30211D;
+    --dark-karten: #3B2A24;
+    --dark-text: #F5F0E7;
+    --dark-akzent: #B64A32;
+    --dark-gelb: #E0A044;
+}
+
+body.dark-mode {
+    background-color: var(--dark-hintergrund);
+    color: var(--dark-text);
 }
 
 body {
@@ -109,9 +127,11 @@ main {
 }
 
 .produkt-karten {
-    display: flex;
-    justify-content: space-between;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
     gap: 30px;
+    background-color: #F5F0E7;
+    padding: 30px;
 }
 
 .produkt-karte img {
@@ -124,8 +144,8 @@ main {
     background-color: #FFFFFF;
     border-radius: 8px;
     padding: 20px;
-    flex: 1;
     box-sizing: border-box;
+    min-width: 0;
 }
 
 .produkt-karten {
@@ -150,11 +170,13 @@ main {
 
 
 
+
+
+
 @media (max-width: 600px) {
 
     .produkt-karten {
 
-        flex-direction: column;
         gap: 20px;
         padding: 30px;
     }
@@ -289,7 +311,7 @@ main {
     .about-text-titel {
         width: 100%;
         font-size: 36px;
-        margin-top: 10px;
+        margin-top: -15px;
         margin-bottom: 15px;
     }
 
@@ -309,7 +331,6 @@ main {
 
 
 .about-main {
-    <main class="about-main">
     flex: 1;
 }
 
@@ -321,8 +342,10 @@ main {
     background-color: #F5F0E7;
 }
 
-about-image {
+.about-image {
     flex: 1;
+    min-width: 0;
+    width: 50%;
 }
 
 .about-image img {
@@ -334,6 +357,8 @@ about-image {
 .about-text-titel {
     color: #30241F;
     font-size: var(--font-h4);
+    flex: 1;
+    min-width: 0;
 }
 
 .about-text {
@@ -435,3 +460,48 @@ about-image {
     margin-top: 10px;
 }
 
+
+@media (max-width: 600px) {
+    .about-image {
+        width: 100%;
+    }
+}
+
+
+
+
+body.dark-mode .header,
+body.dark-mode .footer {
+    background-color: var(--dark-header);
+}
+
+body.dark-mode .produkt-karte {
+    background-color: var(--dark-karten);
+    color: var(--dark-text);
+}
+
+body.dark-mode .produkt-karte h3 {
+    color: var(--dark-text);
+}
+
+body.dark-mode .produkt-karte p {
+    color: var(--dark-gelb);
+}
+
+
+
+body.dark-mode .kontakt-formular {
+    background-color: var(--dark-karten);
+    color: var(--dark-text);
+}
+
+body.dark-mode .kontakt-formular input,
+body.dark-mode .kontakt-formular textarea {
+    background-color: var(--dark-hintergrund);
+    color: var(--dark-text);
+    border: 1px solid var(--dark-header);
+}
+
+body.dark-mode .kontakt-formular label {
+    color: var(--dark-text);
+}
